@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "welcome-hero",
+      "description": "A calming, abstract image with soft, flowing shapes in pastel colors, representing a sense of peace and support.",
+      "imageUrl": "https://picsum.photos/seed/mindease1/1200/800",
+      "imageHint": "calm abstract"
+    }
+  ]
 }
